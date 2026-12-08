@@ -1,3 +1,9 @@
+<!-- ez-banner:start -->
+<p align="center">
+  <a href="https://edwardzehuazhang.com"><img src=".github/assets/banner.png" alt="Haggstorm Fe, by Edward Zhang" width="100%"></a>
+</p>
+<!-- ez-banner:end -->
+
 This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
 
 ## Getting Started
@@ -34,3 +40,21 @@ You can check out [the Next.js GitHub repository](https://github.com/vercel/next
 The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
 
 Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+
+<!-- ez-footer:start -->
+---
+
+<p align="center">
+  <a href="https://edwardzehuazhang.com"><img src=".github/assets/footer.png" alt="Edward Zhang, built in Singapore" width="100%"></a>
+</p>
+
+<p align="center">
+  <a href="https://edwardzehuazhang.com">Website</a> &nbsp;&middot;&nbsp;
+  <a href="https://github.com/EdwardZehuaZhang">GitHub</a> &nbsp;&middot;&nbsp;
+  <a href="https://www.kelin.studio">Kelin Studio</a>
+</p>
+
+<p align="center">
+  <sub>Built by <a href="https://edwardzehuazhang.com">Edward Zhang</a> in Singapore.</sub>
+</p>
+<!-- ez-footer:end -->
